@@ -1,12 +1,30 @@
-README.md
+# =========================
+# Maven
+# =========================
 target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-.idea/dataSources.local.xml
-.idea/dataSources/
+!.mvn/wrapper/maven-wrapper.jar
 
-### STS ###
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Eclipse / STS
+# =========================
 .apt_generated
 .classpath
 .factorypath
@@ -15,21 +33,26 @@ target/
 .springBeans
 .sts4-cache
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+# =========================
+# Environment / Secrets
+# =========================
+.env
+application-local.yml
+
+# =========================
+# Build
+# =========================
 build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
-.vscode/
+# =========================
+# Do NOT ignore these
+# =========================
+!README.md
+!postman/Finance-API-Collection.json
+!postman/Finance-Environment.json
